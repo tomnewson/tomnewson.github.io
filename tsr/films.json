@@ -1,0 +1,26 @@
+[
+ {
+  "name": "not alone",
+  "file": "media/not-alone-2414436f.mp4",
+  "poster": "media/not-alone-2414436f.jpg",
+  "loop": false
+ },
+ {
+  "name": "choose uni",
+  "file": "media/choose-uni-f0406d11.mp4",
+  "poster": "media/choose-uni-f0406d11.jpg",
+  "loop": false
+ },
+ {
+  "name": "lofi study",
+  "file": "media/lofi-study-75cf70f2.mp4",
+  "poster": "media/lofi-study-75cf70f2.jpg",
+  "loop": true
+ },
+ {
+  "name": "moving out",
+  "file": "media/moving-out-bc839a03.mp4",
+  "poster": "media/moving-out-bc839a03.jpg",
+  "loop": false
+ }
+]
