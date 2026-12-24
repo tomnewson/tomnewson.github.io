@@ -22,5 +22,17 @@
   "file": "media/moving-out-bc839a03.mp4",
   "poster": "media/moving-out-bc839a03.jpg",
   "loop": false
+ },
+ {
+  "name": "plan b",
+  "file": "media/plan-b-519838ec.mp4",
+  "poster": "media/plan-b-519838ec.jpg",
+  "loop": false
+ },
+ {
+  "name": "night shift",
+  "file": "media/night-shift-d91bc880.mp4",
+  "poster": "media/night-shift-d91bc880.jpg",
+  "loop": false
  }
 ]
