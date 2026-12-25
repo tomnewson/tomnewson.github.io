@@ -12,6 +12,11 @@
 <body>
 <main>
   <section aria-label="3D viewer">
+    <div id="kinds" class="row" role="group" aria-label="Kind">
+      <button id="people" type="button" aria-label="People" title="People"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM4.500 21c.5-4.500 3.500-6 7.500-6s7 1.500 7.500 6"/></svg></button>
+      <button id="things" type="button" aria-label="Things" title="Things"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16v12H4zM8 3l4 4 4-4"/></svg></button>
+      <button id="places" type="button" aria-label="Places" title="Places"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7M5.500 9.500V20h13V9.500M10 20v-5h4v5"/></svg></button>
+    </div>
     <nav id="items" aria-label="Choose what to look at"></nav>
     <div id="stage">
       <canvas id="view" aria-label="3D model. Drag to turn, pinch or scroll to zoom." tabindex="0"></canvas>
