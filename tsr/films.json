@@ -16,10 +16,12 @@
   "file": "media/lofi-study-f89bf8e4.mp4",
   "poster": "media/lofi-study-f89bf8e4.jpg",
   "loop": true,
-  "credit": {
-   "text": "Rain: alex36917 (freesound.org), CC BY, edited",
-   "url": "https://freesound.org/people/alex36917/sounds/524605/"
-  }
+  "credit": [
+   [
+    "Rain: alex36917 (freesound.org), CC BY, edited",
+    "https://freesound.org/people/alex36917/sounds/524605/"
+   ]
+  ]
  },
  {
   "name": "moving out",
@@ -41,9 +43,39 @@
  },
  {
   "name": "channel surfing",
-  "file": "media/channel-surfing-b658279d.mp4",
-  "poster": "media/channel-surfing-b658279d.jpg",
-  "loop": false
+  "file": "media/channel-surfing-04755d2e.mp4",
+  "poster": "media/channel-surfing-04755d2e.jpg",
+  "loop": false,
+  "credit": [
+   [
+    "Sounds: ",
+    null
+   ],
+   [
+    "Work With Sounds / Technical Museum of Slovenia",
+    "https://commons.wikimedia.org/wiki/File:WWS_Alarmclockringing.ogg"
+   ],
+   [
+    ", ",
+    null
+   ],
+   [
+    "RHumphries",
+    "https://commons.wikimedia.org/wiki/File:Rhumphries_-_rbh-thunder-storm.ogg"
+   ],
+   [
+    ", ",
+    null
+   ],
+   [
+    "Gravity Sound",
+    "https://commons.wikimedia.org/wiki/File:Hard_Punch_Flesh_(Gravity_Sound).mp3"
+   ],
+   [
+    " (CC BY, edited)",
+    null
+   ]
+  ]
  },
  {
   "name": "results morning",
