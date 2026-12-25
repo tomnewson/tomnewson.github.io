@@ -13,9 +13,13 @@
  },
  {
   "name": "lofi study",
-  "file": "media/lofi-study-5bbac558.mp4",
-  "poster": "media/lofi-study-5bbac558.jpg",
-  "loop": true
+  "file": "media/lofi-study-f89bf8e4.mp4",
+  "poster": "media/lofi-study-f89bf8e4.jpg",
+  "loop": true,
+  "credit": {
+   "text": "Rain: alex36917 (freesound.org), CC BY, edited",
+   "url": "https://freesound.org/people/alex36917/sounds/524605/"
+  }
  },
  {
   "name": "moving out",
